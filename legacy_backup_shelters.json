@@ -1,0 +1,362 @@
+[
+  {
+    "name": "Ban Chi huy PCLB Thanh pho Nha Trang",
+    "shelter_type": "Government",
+    "address": "05 Nguyen Binh Khiem, Van Thang, Nha Trang",
+    "latitude": 12.2512,
+    "longitude": 109.1956,
+    "capacity": 80,
+    "priority": 1
+  },
+  {
+    "name": "Benh vien Da khoa tinh Khanh Hoa",
+    "shelter_type": "Hospital",
+    "address": "19 Le Thanh Ton, Van Thang, Nha Trang",
+    "latitude": 12.2512,
+    "longitude": 109.1965,
+    "capacity": 500,
+    "priority": 1
+  },
+  {
+    "name": "Benh vien Quan y 87 - Quan doan 3",
+    "shelter_type": "Hospital",
+    "address": "02 Nguyen Binh Khiem, Van Thang, Nha Trang",
+    "latitude": 12.2498,
+    "longitude": 109.1948,
+    "capacity": 300,
+    "priority": 1
+  },
+  {
+    "name": "Benh vien Y hoc co truyen Nha Trang",
+    "shelter_type": "Hospital",
+    "address": "47 Le Huu Trac, Phuoc Hai, Nha Trang",
+    "latitude": 12.2345,
+    "longitude": 109.1892,
+    "capacity": 200,
+    "priority": 1
+  },
+  {
+    "name": "Benh vu Phu san Nha Trang",
+    "shelter_type": "Hospital",
+    "address": "78 Tran Quang Dieu, Phuong Sai, Nha Trang",
+    "latitude": 12.2367,
+    "longitude": 109.1789,
+    "capacity": 150,
+    "priority": 1
+  },
+  {
+    "name": "Benh vien Da lieu Khanh Hoa",
+    "shelter_type": "Hospital",
+    "address": "34 Yersin, Phuong Sai, Nha Trang",
+    "latitude": 12.2356,
+    "longitude": 109.1765,
+    "capacity": 100,
+    "priority": 2
+  },
+  {
+    "name": "San van dong Nha Trang",
+    "shelter_type": "Sports",
+    "address": "01 To Hieu, Van Thang, Nha Trang",
+    "latitude": 12.2589,
+    "longitude": 109.1934,
+    "capacity": 10000,
+    "priority": 2
+  },
+  {
+    "name": "Tram Y te Phuong Phuoc Hai",
+    "shelter_type": "HealthCenter",
+    "address": "12 Pham Van Dong, Phuoc Hai, Nha Trang",
+    "latitude": 12.2389,
+    "longitude": 109.1923,
+    "capacity": 80,
+    "priority": 2
+  },
+  {
+    "name": "Tram Y te Phuong Phuoc Long",
+    "shelter_type": "HealthCenter",
+    "address": "89 Nguyen Trai, Phuoc Long, Nha Trang",
+    "latitude": 12.2645,
+    "longitude": 109.1876,
+    "capacity": 80,
+    "priority": 2
+  },
+  {
+    "name": "Tram Y te Phuong Phuong Sai",
+    "shelter_type": "HealthCenter",
+    "address": "56 Bach Dang, Phuong Sai, Nha Trang",
+    "latitude": 12.2401,
+    "longitude": 109.1789,
+    "capacity": 80,
+    "priority": 2
+  },
+  {
+    "name": "Tram Y te Phuong Van Thang",
+    "shelter_type": "HealthCenter",
+    "address": "Duong 23 thang 10, Van Thang, Nha Trang",
+    "latitude": 12.2534,
+    "longitude": 109.1956,
+    "capacity": 80,
+    "priority": 2
+  },
+  {
+    "name": "Tram Y te Phuong Van Thanh",
+    "shelter_type": "HealthCenter",
+    "address": "05 Ly Thuong Kiet, Van Thanh, Nha Trang",
+    "latitude": 12.2567,
+    "longitude": 109.2012,
+    "capacity": 80,
+    "priority": 2
+  },
+  {
+    "name": "Tram Y te Phuong Vinh Nguyen",
+    "shelter_type": "HealthCenter",
+    "address": "23 Tran Binh Trong, Vinh Nguyen, Nha Trang",
+    "latitude": 12.2678,
+    "longitude": 109.2056,
+    "capacity": 80,
+    "priority": 2
+  },
+  {
+    "name": "Tram Y te Xa Vinh Hiep",
+    "shelter_type": "HealthCenter",
+    "address": "Vinh Hiep, Nha Trang",
+    "latitude": 12.2956,
+    "longitude": 109.1678,
+    "capacity": 60,
+    "priority": 2
+  },
+  {
+    "name": "Tram Y te Xa Vinh Thanh",
+    "shelter_type": "HealthCenter",
+    "address": "Vinh Thanh, Nha Trang",
+    "latitude": 12.2876,
+    "longitude": 109.1567,
+    "capacity": 60,
+    "priority": 2
+  },
+  {
+    "name": "Tru so Cong an Thanh pho Nha Trang",
+    "shelter_type": "Government",
+    "address": "40 Tran Phu, Phuong Loc Tho, Nha Trang",
+    "latitude": 12.2445,
+    "longitude": 109.1898,
+    "capacity": 150,
+    "priority": 2
+  },
+  {
+    "name": "Truong Cao dang Nha Trang",
+    "shelter_type": "School",
+    "address": "23 Nguyen Tat, Van Thang, Nha Trang",
+    "latitude": 12.2567,
+    "longitude": 109.1945,
+    "capacity": 2000,
+    "priority": 2
+  },
+  {
+    "name": "Truong Dai hoc Khanh Hoa",
+    "shelter_type": "School",
+    "address": "01 Nguyen Canh Cha, Van Thang, Nha Trang",
+    "latitude": 12.2598,
+    "longitude": 109.1967,
+    "capacity": 3000,
+    "priority": 2
+  },
+  {
+    "name": "Truong THPT Le Quy Don",
+    "shelter_type": "School",
+    "address": "01 Le Thanh Ton, Van Thang, Nha Trang",
+    "latitude": 12.2523,
+    "longitude": 109.1956,
+    "capacity": 1000,
+    "priority": 2
+  },
+  {
+    "name": "Truong THPT Nguyen Van Troi",
+    "shelter_type": "School",
+    "address": "78 Tran Phu, Phuong Loc Tho, Nha Trang",
+    "latitude": 12.2456,
+    "longitude": 109.1867,
+    "capacity": 1500,
+    "priority": 2
+  },
+  {
+    "name": "Truong THPT Phan Boi Chau",
+    "shelter_type": "School",
+    "address": "34 Phan Dinh Giot, Van Thang, Nha Trang",
+    "latitude": 12.2556,
+    "longitude": 109.1989,
+    "capacity": 1200,
+    "priority": 2
+  },
+  {
+    "name": "UBND Thanh pho Nha Trang",
+    "shelter_type": "Government",
+    "address": "01 Tran Phu, Phuong Loc Tho, Nha Trang",
+    "latitude": 12.2434,
+    "longitude": 109.1889,
+    "capacity": 200,
+    "priority": 2
+  },
+  {
+    "name": "Chua An Quang",
+    "shelter_type": "Religious",
+    "address": "56 Pham Van Dong, Van Thang, Nha Trang",
+    "latitude": 12.2567,
+    "longitude": 109.1923,
+    "capacity": 250,
+    "priority": 3
+  },
+  {
+    "name": "Chua Long Son",
+    "shelter_type": "Religious",
+    "address": "22 Phuong Vinh Phuoc, Nha Trang",
+    "latitude": 12.2689,
+    "longitude": 109.1956,
+    "capacity": 400,
+    "priority": 3
+  },
+  {
+    "name": "Nha thi dau da nang Tran Quoc Toan",
+    "shelter_type": "Sports",
+    "address": "34 Le Thanh Ton, Van Thang, Nha Trang",
+    "latitude": 12.2534,
+    "longitude": 109.1978,
+    "capacity": 3000,
+    "priority": 3
+  },
+  {
+    "name": "Nha tho Phuoc Hai",
+    "shelter_type": "Religious",
+    "address": "34 Tran Quang Dieu, Phuoc Hai, Nha Trang",
+    "latitude": 12.2356,
+    "longitude": 109.1889,
+    "capacity": 300,
+    "priority": 3
+  },
+  {
+    "name": "Nha Van hoa Phuong Phuoc Hai",
+    "shelter_type": "CommunityCenter",
+    "address": "23 Le Huu Trac, Phuoc Hai, Nha Trang",
+    "latitude": 12.2378,
+    "longitude": 109.1901,
+    "capacity": 300,
+    "priority": 3
+  },
+  {
+    "name": "Nha Van hoa Phuong Van Thang",
+    "shelter_type": "CommunityCenter",
+    "address": "45 Nguyen Trai, Van Thang, Nha Trang",
+    "latitude": 12.2545,
+    "longitude": 109.1967,
+    "capacity": 300,
+    "priority": 3
+  },
+  {
+    "name": "Nha Van hoa Phuong Van Thanh",
+    "shelter_type": "CommunityCenter",
+    "address": "67 Ly Thuong Kiet, Van Thanh, Nha Trang",
+    "latitude": 12.2578,
+    "longitude": 109.2023,
+    "capacity": 300,
+    "priority": 3
+  },
+  {
+    "name": "Nha Van hoa Thanh pho Nha Trang",
+    "shelter_type": "CommunityCenter",
+    "address": "01 Tran Phu, Phuong Loc Tho, Nha Trang",
+    "latitude": 12.2434,
+    "longitude": 109.1889,
+    "capacity": 500,
+    "priority": 3
+  },
+  {
+    "name": "Thanh duong Hoi giao Nha Trang",
+    "shelter_type": "Religious",
+    "address": "78 Nguyen Thi Minh Khai, Van Thanh, Nha Trang",
+    "latitude": 12.2589,
+    "longitude": 109.2012,
+    "capacity": 200,
+    "priority": 3
+  },
+  {
+    "name": "Trung tam Huan luyen The thao Nha Trang",
+    "shelter_type": "Sports",
+    "address": "67 Nguyen Trai, Van Thang, Nha Trang",
+    "latitude": 12.2567,
+    "longitude": 109.1998,
+    "capacity": 2000,
+    "priority": 3
+  },
+  {
+    "name": "Trung tam Van hoa Xa hoi Nha Trang",
+    "shelter_type": "CommunityCenter",
+    "address": "89 Tran Phu, Nha Trang",
+    "latitude": 12.2445,
+    "longitude": 109.1876,
+    "capacity": 400,
+    "priority": 3
+  },
+  {
+    "name": "Truong THCS Ly Tu Trong",
+    "shelter_type": "School",
+    "address": "12 Nguyen Thien Thuat, Phuoc Hai, Nha Trang",
+    "latitude": 12.2367,
+    "longitude": 109.1912,
+    "capacity": 800,
+    "priority": 3
+  },
+  {
+    "name": "Truong THCS Van Thang",
+    "shelter_type": "School",
+    "address": "78 Phan Chu Trinh, Van Thang, Nha Trang",
+    "latitude": 12.2534,
+    "longitude": 109.1989,
+    "capacity": 900,
+    "priority": 3
+  },
+  {
+    "name": "Truong THPT Tran Hung Dao",
+    "shelter_type": "School",
+    "address": "56 Ly Thuong Kiet, Phuong Phuong Sai, Nha Trang",
+    "latitude": 12.2423,
+    "longitude": 109.1823,
+    "capacity": 1100,
+    "priority": 3
+  },
+  {
+    "name": "Truong Tieu hoc Nguyen Binh Khiem",
+    "shelter_type": "School",
+    "address": "45 Dai Lo Dong Tay, Van Thang, Nha Trang",
+    "latitude": 12.2512,
+    "longitude": 109.1934,
+    "capacity": 600,
+    "priority": 3
+  },
+  {
+    "name": "Truong Tieu hoc Phuoc Hai 1",
+    "shelter_type": "School",
+    "address": "34 Le Loi, Phuoc Hai, Nha Trang",
+    "latitude": 12.2398,
+    "longitude": 109.1934,
+    "capacity": 500,
+    "priority": 3
+  },
+  {
+    "name": "UBND Phuong Phuoc Hai",
+    "shelter_type": "Government",
+    "address": "12 Pham Van Dong, Phuoc Hai, Nha Trang",
+    "latitude": 12.2389,
+    "longitude": 109.1923,
+    "capacity": 100,
+    "priority": 3
+  },
+  {
+    "name": "UBND Phuong Van Thang",
+    "shelter_type": "Government",
+    "address": "78 Nguyen Trai, Van Thang, Nha Trang",
+    "latitude": 12.2556,
+    "longitude": 109.1978,
+    "capacity": 100,
+    "priority": 3
+  }
+]

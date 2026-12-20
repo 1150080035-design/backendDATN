@@ -1,0 +1,141 @@
+{
+  "engine_version": "2.0.0",
+  "feature_schema_version": "fdss-ml-features-v1",
+  "topology_hash": "4c8ce51ae4cf3ce02ae99b90833bb5316a9eebb97be54ea3ef5208dc5ceba11f",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "scenarios": [
+    "medium_rain_95",
+    "heavy_rain_140",
+    "coastal_high_tide",
+    "stress_extreme_200_fault"
+  ],
+  "dataset_params": {
+    "n_scenarios": 300,
+    "max_states": 7,
+    "max_cands": 64
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.5",
+  "ml_status": "Candidate",
+  "gates": {
+    "speedup_ge_2x": true,
+    "objective_median_le_5pct": true,
+    "objective_p95_le_15pct": true,
+    "balance_error_le_1e_6": true,
+    "stress_evaluated": true
+  },
+  "artifacts": {
+    "42": {
+      "model_id": "rf_4c8ce51ae4cf_dt60_f100p0_e1p0_s0p1_seed42",
+      "dataset_hash": "1a4d726fc2b9432567176a153ec62989b52211c6554defa5b7053d970e864cfe",
+      "dataset_params": {
+        "n_scenarios": 300,
+        "max_states": 7,
+        "max_cands": 64
+      },
+      "split_counts": {
+        "train": 80608,
+        "val": 26880,
+        "test": 26880
+      },
+      "val_metrics": {
+        "state_mae": 5288.515095717005,
+        "state_spearman": 0.8614323622181451,
+        "n_states": 420
+      },
+      "test_metrics": {
+        "state_mae": 4526.081540099036,
+        "state_spearman": 0.8281827231684037,
+        "n_states": 420
+      },
+      "status": "Experimental"
+    },
+    "43": {
+      "model_id": "rf_4c8ce51ae4cf_dt60_f100p0_e1p0_s0p1_seed43",
+      "dataset_hash": "d86059504329e65d3fdc31065de06f3c232ce3096feab616fef26290d2165e0e",
+      "dataset_params": {
+        "n_scenarios": 300,
+        "max_states": 7,
+        "max_cands": 64
+      },
+      "split_counts": {
+        "train": 80638,
+        "val": 26880,
+        "test": 26880
+      },
+      "val_metrics": {
+        "state_mae": 7397.899136979147,
+        "state_spearman": 0.8239812398883509,
+        "n_states": 420
+      },
+      "test_metrics": {
+        "state_mae": 8530.446397519803,
+        "state_spearman": 0.8551687068056234,
+        "n_states": 420
+      },
+      "status": "Experimental"
+    },
+    "44": {
+      "model_id": "rf_4c8ce51ae4cf_dt60_f100p0_e1p0_s0p1_seed44",
+      "dataset_hash": "6250a241ed18e2c8efa3ef10277031bda3da658d173cce4b1c26764071622e44",
+      "dataset_params": {
+        "n_scenarios": 300,
+        "max_states": 7,
+        "max_cands": 64
+      },
+      "split_counts": {
+        "train": 80608,
+        "val": 26880,
+        "test": 26880
+      },
+      "val_metrics": {
+        "state_mae": 4671.95485081928,
+        "state_spearman": 0.8126503769260319,
+        "n_states": 420
+      },
+      "test_metrics": {
+        "state_mae": 3399.4937565247,
+        "state_spearman": 0.7968650739644334,
+        "n_states": 420
+      },
+      "status": "Experimental"
+    }
+  },
+  "paired_summary": {
+    "n_pairs": 12,
+    "n_decisions_measured": 72,
+    "median_mpc_latency_ms": 502.571,
+    "median_ml_latency_ms": 82.371,
+    "p95_mpc_latency_ms": 886.663,
+    "p95_ml_latency_ms": 117.132,
+    "speedup_ratio": 6.101,
+    "gate_speedup_passed": true,
+    "objective_diff_pct_median": 0.0782,
+    "objective_diff_pct_p95": 0.4131,
+    "objective_diff_pct_ci95": [
+      0.0523,
+      0.2625
+    ],
+    "objective_diff_pct_range": [
+      0.0,
+      0.4901
+    ]
+  },
+  "stress_summary": {
+    "n_stress_runs": 120,
+    "stress_scenarios_per_seed": 40,
+    "objective_diff_pct_median": 0.0,
+    "objective_diff_pct_range": [
+      -0.0326,
+      12.4657
+    ],
+    "median_speedup_ratio": 2.687
+  },
+  "rows_count": 51,
+  "stress_rows_count": 120,
+  "note": "Mạng demo 3 khu vực giả lập; kết quả dùng cho đánh giá mô phỏng."
+}

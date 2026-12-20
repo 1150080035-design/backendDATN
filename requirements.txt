@@ -1,0 +1,11 @@
+django>=5.0,<7.0
+mssql-django>=1.4
+pyodbc>=5.0
+django-cors-headers>=4.0
+djangorestframework>=3.14
+PyJWT>=2.8
+numpy>=2.0
+scipy>=1.14
+scikit-learn>=1.5
+shapely>=2.0
+pyproj>=3.6
